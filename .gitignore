@@ -1,0 +1,13 @@
+# Machine-specific config
+~/.idea_funnel_config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
